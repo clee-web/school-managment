@@ -1,0 +1,8 @@
+{
+  "name": "EduPulse School",
+  "description": "Android-ready school management app for student attendance tracking, fee collection, and campus operations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
